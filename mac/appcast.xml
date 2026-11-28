@@ -4,19 +4,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.90</title>
-            <pubDate>Sat, 28 Nov 2026 09:47:08 +1000</pubDate>
-            <sparkle:version>0.3.90</sparkle:version>
-            <sparkle:shortVersionString>0.3.90</sparkle:shortVersionString>
+            <title>0.3.91</title>
+            <pubDate>Sun, 29 Nov 2026 07:46:51 +1000</pubDate>
+            <sparkle:version>0.3.91</sparkle:version>
+            <sparkle:shortVersionString>0.3.91</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Chats come back by themselves after a restart. When the Mac restarts, or Séance stops unexpectedly, every chat that was open reopens with its conversation, without asking first. A chat that was in the middle of work carries on where it stopped. One that was waiting for your answer reopens at its question and is listed under Needs you. Archived chats stay closed. A message you had just sent that never reached the agent is sent once more when the chat is ready. A line at the bottom of the sidebar says what happened, for example "Reopened 4 chats, 1 carried on, 1 needs you".
+            <description sparkle:format="markdown"><![CDATA[Messages from your phone no longer wait for you to pick it up again. When the Mac chat can't take a message or an answer yet, your Mac keeps it and sends it itself as soon as it can, even with your phone locked. If it still hasn't gone after two minutes, your phone tells you once, with the reason. The Mac chat shows a bar while a message waits, with Send Now.
 
-A chat whose terminal stops while its agent is still running is now kept as interrupted, ready to reopen, instead of being closed.
+If you've left unsent text in the Mac chat, Séance waits until you've stopped typing for 30 seconds, sets your text aside, sends the phone's message on its own and puts your text back exactly as it was.
+
+Messages now also go to a Mac chat that is scrolled up or in a background tab.
+
+New: Séance → Restart and Bring Chats Back… restarts your Mac and reopens your chats afterwards. You type your password in Terminal; Séance never sees it.
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.90/Seance-0.3.90.dmg" length="103386918" type="application/octet-stream" sparkle:edSignature="o2W2xktxskqUcvE853rIg8GBo6FjoaQUypY4mnYg4cxD2gs5LyH6MkCePP5U27bdrlvLAYaICDa/imyNgupxBA=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.91/Seance-0.3.91.dmg" length="103607239" type="application/octet-stream" sparkle:edSignature="8sYGELW1nwK6SBeyYh/+fEZr/uDJt0Agr3dBb7wPXI3uiS4ve2YwEBb+F65kiNlUYqeH3y2G1Scn8Ahahas2Aw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: u+xtCmtWRAHi9mSa1ZECfVEjtmBtN7HtDyS7+sAFAnFzRlOi/EMvvBVYeSXnte9Eap/RXAlisVyQFfYXewVVAQ==
-length: 1848
+edSignature: eQBIoXgMe9Z1tLq+E8xDnMmLClMtV2IMWTSkVkQCJ9W2kcuNgOhG5slJ4g/jjUe84PDhnJXDWoPSTkzOF7J/AQ==
+length: 1945
 -->
