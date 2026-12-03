@@ -4,19 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.92</title>
-            <pubDate>Sun, 29 Nov 2026 09:41:23 +1000</pubDate>
-            <sparkle:version>0.3.92</sparkle:version>
-            <sparkle:shortVersionString>0.3.92</sparkle:shortVersionString>
+            <title>0.3.93</title>
+            <pubDate>Thu, 03 Dec 2026 19:41:52 +1000</pubDate>
+            <sparkle:version>0.3.93</sparkle:version>
+            <sparkle:shortVersionString>0.3.93</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Two kinds of Claude Code question now reach your phone. A permission request that one of your rules asks for (for example "Rule Bash(touch:*) from user settings says to ask.") can be answered from your phone again.
+            <description sparkle:format="markdown"><![CDATA[When Codex asks "Trust this folder?" before it starts in a new project, the chat now shows that it needs you, and you can answer from your phone. Before, a new chat sat on "Preparing conversation…" until the question was answered in Terminal view.
 
-When Claude Code starts by asking "Make auto mode your default permission mode?", the chat now shows that it needs you, instead of looking finished, and you can answer from your phone. "No, keep manual mode" is a tap. "Yes" changes the default for every new Claude session on that account, so it isn't offered from the widget or the Lock Screen.
+Your answers to Codex's questions are confirmed again with Codex 0.171. They were going through, but your phone was told they might not have.
+
+On the Mac, the line under a message waiting to send is shorter.
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.92/Seance-0.3.92.dmg" length="103619758" type="application/octet-stream" sparkle:edSignature="+KGCP6HtHi9Z7LQipvh1ZvO7liPtUhyhHQOxpxmQNZuOwNBIt4ToMzpqI/WGKHqA15hny8KU0JHQTCgNkgIfAw=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.93/Seance-0.3.93.dmg" length="103621408" type="application/octet-stream" sparkle:edSignature="ldmk5gS/vV1a39Uir85DU9g+qfq7cfE32yTyrQKHBZTL9j3Eelov8ww2nf2IXcaGX2U6PSFFAICF+AgLYGIBAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Ua0/5zaIDXhxJKNyXxlr9WUYEudepeOILEwx1WS8HJNfOLB7tJ1NBEOY7xg1OhOD+mJ8eQBK6xcpkb/Bd2xDDg==
-length: 1698
+edSignature: YnvFGnyXGg9OyRjWvlt47WAUwC4W9x5JVSzm2oI44iHZe0CKNnNPNJpUvFjVii+ndzd5npKIWuiHJt/dfrtvAw==
+length: 1595
 -->
