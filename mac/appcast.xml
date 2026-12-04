@@ -4,21 +4,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.93</title>
-            <pubDate>Thu, 03 Dec 2026 19:41:52 +1000</pubDate>
-            <sparkle:version>0.3.93</sparkle:version>
-            <sparkle:shortVersionString>0.3.93</sparkle:shortVersionString>
+            <title>0.3.94</title>
+            <pubDate>Sat, 05 Dec 2026 01:49:12 +1000</pubDate>
+            <sparkle:version>0.3.94</sparkle:version>
+            <sparkle:shortVersionString>0.3.94</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[When Codex asks "Trust this folder?" before it starts in a new project, the chat now shows that it needs you, and you can answer from your phone. Before, a new chat sat on "Preparing conversation…" until the question was answered in Terminal view.
+            <description sparkle:format="markdown"><![CDATA[New agent accounts now use Claude's and Codex's own approval settings. Accounts you already have keep running without asking for approval, and Settings → Agents has a "Run without asking for approval" switch for each account.
 
-Your answers to Codex's questions are confirmed again with Codex 0.171. They were going through, but your phone was told they might not have.
+Opening a folder no longer runs commands from a .macterm/layout.yaml inside it. Your own project files in ~/.config/macterm/projects still apply.
 
-On the Mac, the line under a message waiting to send is shorter.
+A chat can close the chats it opened once they have finished: seance-agent chat close <id>, or --done for all of them.
+
+About Séance now lists the software Séance includes, with its licences. The seance command's messages start with "seance:".
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.93/Seance-0.3.93.dmg" length="103621408" type="application/octet-stream" sparkle:edSignature="ldmk5gS/vV1a39Uir85DU9g+qfq7cfE32yTyrQKHBZTL9j3Eelov8ww2nf2IXcaGX2U6PSFFAICF+AgLYGIBAw=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.94/Seance-0.3.94.dmg" length="103885464" type="application/octet-stream" sparkle:edSignature="hk6ObLJ4A91+aGP8beRbDO3mTrgZwHv7yTnaXtWctXMQteLW4YE/lXVN2nOVWpCEA/eH5QvrmEmqIc9cZmaeBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YnvFGnyXGg9OyRjWvlt47WAUwC4W9x5JVSzm2oI44iHZe0CKNnNPNJpUvFjVii+ndzd5npKIWuiHJt/dfrtvAw==
-length: 1595
+edSignature: KaoAR2gO6I6PVhDIQ9+eRD55I98cTsy1pfju4/5k/zHTou8I29h4TBAFpRJPt1G8BoM7Qd32sPl1sN2Exhc8CA==
+length: 1758
 -->
