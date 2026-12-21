@@ -4,15 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.96</title>
-            <pubDate>Mon, 21 Dec 2026 15:07:15 +1000</pubDate>
-            <sparkle:version>0.3.96</sparkle:version>
-            <sparkle:shortVersionString>0.3.96</sparkle:shortVersionString>
+            <title>0.3.97</title>
+            <pubDate>Mon, 21 Dec 2026 18:30:51 +1000</pubDate>
+            <sparkle:version>0.3.97</sparkle:version>
+            <sparkle:shortVersionString>0.3.97</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.96/Seance-0.3.96.dmg" length="105204894" type="application/octet-stream" sparkle:edSignature="Dt/1JVwMN7ozjtNC5VV8SVv3lf3pMFej/w2ixlvPmeQfbh6M/ru0sM1DOd2wMT0HNv7/1WWuojbFX19jywI2CA=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.97/Seance-0.3.97.dmg" length="105336248" type="application/octet-stream" sparkle:edSignature="7iij3N6s3yXvZQevp9HmTMoEbh2pI+WNukhCeS9o6xIa/MecbIx9lKs87m060N09y7iuBBL1QTZZWUjmh33MDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zKghi4eO0N+q6EJDtDQ6K4C1agtcauoqjwVUSJrtNc9luHyEAwXBaw3YIYHzReDaZjcU5YFW6pdKg8x9qeVIBg==
+edSignature: gI61CLuaStU+sSLEzUgAAliSG8QHJnbXsg7wCfXkL7OVQX3ysYs/+LtZs9Zm1a3uQ9GDTRHpHWCaTTOgp7zgAg==
 length: 1058
 -->
