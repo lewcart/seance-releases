@@ -4,15 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.97</title>
-            <pubDate>Mon, 21 Dec 2026 18:30:51 +1000</pubDate>
-            <sparkle:version>0.3.97</sparkle:version>
-            <sparkle:shortVersionString>0.3.97</sparkle:shortVersionString>
+            <title>0.3.98</title>
+            <pubDate>Wed, 23 Dec 2026 16:14:16 +1000</pubDate>
+            <sparkle:version>0.3.98</sparkle:version>
+            <sparkle:shortVersionString>0.3.98</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.97/Seance-0.3.97.dmg" length="105336248" type="application/octet-stream" sparkle:edSignature="7iij3N6s3yXvZQevp9HmTMoEbh2pI+WNukhCeS9o6xIa/MecbIx9lKs87m060N09y7iuBBL1QTZZWUjmh33MDw=="></enclosure>
+            <description sparkle:format="markdown"><![CDATA[Messages an agent has already read no longer show as Queued.
+
+A message with a large picture now goes through when Claude is slow to load it.
+]]></description>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.98/Seance-0.3.98.dmg" length="105334165" type="application/octet-stream" sparkle:edSignature="gdoSPDexOoMI0DqhZ+XALtMelJQZeYh/cvfLU4eiSvfN1q/PCaivEJeOJ20VogCLDPcaG1k5sCe6ehB4QLtEAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: gI61CLuaStU+sSLEzUgAAliSG8QHJnbXsg7wCfXkL7OVQX3ysYs/+LtZs9Zm1a3uQ9GDTRHpHWCaTTOgp7zgAg==
-length: 1058
+edSignature: UIk5ZHyQtQbG3fjztaT6dnn3uHXQETHMr/qQl3q1/iVwk262+CNAKdypoT/91PJPYtlXZ9VItgkHcVAyp22mAw==
+length: 1278
 -->
