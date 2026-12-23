@@ -4,19 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.98</title>
-            <pubDate>Wed, 23 Dec 2026 16:14:16 +1000</pubDate>
-            <sparkle:version>0.3.98</sparkle:version>
-            <sparkle:shortVersionString>0.3.98</sparkle:shortVersionString>
+            <title>0.3.99</title>
+            <pubDate>Wed, 23 Dec 2026 18:13:33 +1000</pubDate>
+            <sparkle:version>0.3.99</sparkle:version>
+            <sparkle:shortVersionString>0.3.99</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Messages an agent has already read no longer show as Queued.
-
-A message with a large picture now goes through when Claude is slow to load it.
+            <description sparkle:format="markdown"><![CDATA[- A chat's artifact list looks after itself. Emails, messages, events, reminders and shared items move to Archived once they're sent. Other files move after a day, except pinned files and the newest five.
+- Clear files yourself with the button on a row, or choose Select… in the filter menu. Undo puts them back.
+- Ask a chat to clear its artifacts and it can.
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.98/Seance-0.3.98.dmg" length="105334165" type="application/octet-stream" sparkle:edSignature="gdoSPDexOoMI0DqhZ+XALtMelJQZeYh/cvfLU4eiSvfN1q/PCaivEJeOJ20VogCLDPcaG1k5sCe6ehB4QLtEAA=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.99/Seance-0.3.99.dmg" length="105428698" type="application/octet-stream" sparkle:edSignature="jBoeg9gD1bvMM7/SY8nMd7RKD9Y0P68Oi31/E+gDNxVqwSM32FI2RXf2F0coFcrToWHvuWMZYAiWnmDSyRdpAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UIk5ZHyQtQbG3fjztaT6dnn3uHXQETHMr/qQl3q1/iVwk262+CNAKdypoT/91PJPYtlXZ9VItgkHcVAyp22mAw==
-length: 1278
+edSignature: Iy3NraczTDhJYchlahyNYLuy6aCEo0dsp1NkP5zODbTxM3RJ/ZjEk+1KJa+VZTFd/sLF8fn/1PcoQOtFSL+zBA==
+length: 1499
 -->
