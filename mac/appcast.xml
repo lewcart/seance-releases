@@ -4,19 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.99</title>
-            <pubDate>Wed, 23 Dec 2026 18:13:33 +1000</pubDate>
-            <sparkle:version>0.3.99</sparkle:version>
-            <sparkle:shortVersionString>0.3.99</sparkle:shortVersionString>
+            <title>0.3.100</title>
+            <pubDate>Fri, 25 Dec 2026 14:36:32 +1000</pubDate>
+            <sparkle:version>0.3.100</sparkle:version>
+            <sparkle:shortVersionString>0.3.100</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- A chat's artifact list looks after itself. Emails, messages, events, reminders and shared items move to Archived once they're sent. Other files move after a day, except pinned files and the newest five.
-- Clear files yourself with the button on a row, or choose Select… in the filter menu. Undo puts them back.
-- Ask a chat to clear its artifacts and it can.
+            <description sparkle:format="markdown"><![CDATA[- Claude's questions show on your phone again. Since Claude Code 2.1.354, Séance missed its permission requests, multiple-choice questions, plans and "Trust this folder?".
+- When a chat moves to another account at its limit, Séance picks one that already trusts the folder if it can.
+- An account at its limit is available again as soon as Claude answers on it, for example after you use a limit reset.
+- A Claude chat keeps showing as working while it works, even after you switch to another chat.
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.99/Seance-0.3.99.dmg" length="105428698" type="application/octet-stream" sparkle:edSignature="jBoeg9gD1bvMM7/SY8nMd7RKD9Y0P68Oi31/E+gDNxVqwSM32FI2RXf2F0coFcrToWHvuWMZYAiWnmDSyRdpAQ=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.100/Seance-0.3.100.dmg" length="105584965" type="application/octet-stream" sparkle:edSignature="SPLokYOxXqu+gUKmMNbFh/nZNhDxlB9/albnJGq3JmyXFtup7cg4qmenmEKv6hlT2Vp+DZ4vtSc9YWZWGsBCAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Iy3NraczTDhJYchlahyNYLuy6aCEo0dsp1NkP5zODbTxM3RJ/ZjEk+1KJa+VZTFd/sLF8fn/1PcoQOtFSL+zBA==
-length: 1499
+edSignature: 68lvSXJTBmjACD5yZMRfnD4Own3Ddzw/+iqBo4AAuupTyCamiP980ACNLcHrbqT3/R3TG2IHL7BanvHjAax4CQ==
+length: 1642
 -->
