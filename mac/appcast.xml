@@ -4,18 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.101</title>
-            <pubDate>Fri, 25 Dec 2026 15:48:51 +1000</pubDate>
-            <sparkle:version>0.3.101</sparkle:version>
-            <sparkle:shortVersionString>0.3.101</sparkle:shortVersionString>
+            <title>0.3.102</title>
+            <pubDate>Fri, 25 Dec 2026 18:37:00 +1000</pubDate>
+            <sparkle:version>0.3.102</sparkle:version>
+            <sparkle:shortVersionString>0.3.102</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- A chat that stops on a screen Séance can't read now says "Needs you – open Terminal" and sends an alert, instead of looking idle.
-- When Séance moves a chat to another account, it no longer stops at "Trust this folder?" if you already trusted that folder on the old account.
+            <description sparkle:format="markdown"><![CDATA[- When an account hits its limit, a chat you put on it carries on on your next account, Work before Shared, then goes back by itself once the limit resets. It waits until the chat is quiet, with no unsent text and nothing still running.
+- Moving a chat between accounts no longer makes it look like it just finished a turn.
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.101/Seance-0.3.101.dmg" length="105695321" type="application/octet-stream" sparkle:edSignature="JIRejFtZPmjULOGI0Cs/aBC4NgEU4f2bXZIa6EiXTcfGjHlqkPRQWPLbzFvsv4acICn94FiRstXUwKoPDn0HDw=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.102/Seance-0.3.102.dmg" length="105722755" type="application/octet-stream" sparkle:edSignature="6nT4Apk5J3ezlOcuvykkTeUQEPTiXQWQyyLmvjBMnKUD4SQDpIzlXck4DxsbNFUj9RDeA+/HQhIfTmaj83yyAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hH5KqOHFzM2PBwAzv/F2shiVZgO0Aqpb01eiGQ316pVlwrPNZ2dgcFsekjbPQIrUVkPyWzBnwqk3ANulCDYFDA==
-length: 1422
+edSignature: JnOt3Wefkhrai44Daz+PUqI/jGYYXIv0ly/V7YLRJ+whO0t+mn70Z/iWzhODN4oSTPVCR1/Er+lBI8p1nGkGDw==
+length: 1465
 -->
