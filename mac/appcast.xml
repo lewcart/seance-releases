@@ -4,18 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.102</title>
-            <pubDate>Fri, 25 Dec 2026 18:37:00 +1000</pubDate>
-            <sparkle:version>0.3.102</sparkle:version>
-            <sparkle:shortVersionString>0.3.102</sparkle:shortVersionString>
+            <title>0.3.103</title>
+            <pubDate>Fri, 25 Dec 2026 21:46:19 +1000</pubDate>
+            <sparkle:version>0.3.103</sparkle:version>
+            <sparkle:shortVersionString>0.3.103</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- When an account hits its limit, a chat you put on it carries on on your next account, Work before Shared, then goes back by itself once the limit resets. It waits until the chat is quiet, with no unsent text and nothing still running.
-- Moving a chat between accounts no longer makes it look like it just finished a turn.
+            <description sparkle:format="markdown"><![CDATA[- Alerts are no longer lost when Apple refuses them. All of Séance's alerts now sign in to Apple the same way, and one that can't get through is tried again while it still matters.
+- When every Claude account is at its limit, a stopped chat carries on by itself as soon as one resets. It uses its own account if that has room, and waits if you have a draft in its message box.
+- A long draft is no longer at risk when a chat goes back to its own account.
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.102/Seance-0.3.102.dmg" length="105722755" type="application/octet-stream" sparkle:edSignature="6nT4Apk5J3ezlOcuvykkTeUQEPTiXQWQyyLmvjBMnKUD4SQDpIzlXck4DxsbNFUj9RDeA+/HQhIfTmaj83yyAA=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.103/Seance-0.3.103.dmg" length="105806946" type="application/octet-stream" sparkle:edSignature="8YTHxu7evINGONLHisuv1EyDiJhwyNJr4ROEeapMUk/GiWmQM0quIZnz82wAFS2T37D7oAw28ucL5w8GynUbDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: JnOt3Wefkhrai44Daz+PUqI/jGYYXIv0ly/V7YLRJ+whO0t+mn70Z/iWzhODN4oSTPVCR1/Er+lBI8p1nGkGDw==
-length: 1465
+edSignature: opRtJXxX+M0j/YNKyj0T3Pi3iOtXDWZXoMJyH9xp6x+7yHdi79goyN7cLkXlAKx5fpHCPrruL9AFaEadjJMNBA==
+length: 1597
 -->
