@@ -4,20 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.100</title>
-            <pubDate>Fri, 25 Dec 2026 14:36:32 +1000</pubDate>
-            <sparkle:version>0.3.100</sparkle:version>
-            <sparkle:shortVersionString>0.3.100</sparkle:shortVersionString>
+            <title>0.3.101</title>
+            <pubDate>Fri, 25 Dec 2026 15:48:51 +1000</pubDate>
+            <sparkle:version>0.3.101</sparkle:version>
+            <sparkle:shortVersionString>0.3.101</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Claude's questions show on your phone again. Since Claude Code 2.1.354, Séance missed its permission requests, multiple-choice questions, plans and "Trust this folder?".
-- When a chat moves to another account at its limit, Séance picks one that already trusts the folder if it can.
-- An account at its limit is available again as soon as Claude answers on it, for example after you use a limit reset.
-- A Claude chat keeps showing as working while it works, even after you switch to another chat.
+            <description sparkle:format="markdown"><![CDATA[- A chat that stops on a screen Séance can't read now says "Needs you – open Terminal" and sends an alert, instead of looking idle.
+- When Séance moves a chat to another account, it no longer stops at "Trust this folder?" if you already trusted that folder on the old account.
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.100/Seance-0.3.100.dmg" length="105584965" type="application/octet-stream" sparkle:edSignature="SPLokYOxXqu+gUKmMNbFh/nZNhDxlB9/albnJGq3JmyXFtup7cg4qmenmEKv6hlT2Vp+DZ4vtSc9YWZWGsBCAA=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.101/Seance-0.3.101.dmg" length="105695321" type="application/octet-stream" sparkle:edSignature="JIRejFtZPmjULOGI0Cs/aBC4NgEU4f2bXZIa6EiXTcfGjHlqkPRQWPLbzFvsv4acICn94FiRstXUwKoPDn0HDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 68lvSXJTBmjACD5yZMRfnD4Own3Ddzw/+iqBo4AAuupTyCamiP980ACNLcHrbqT3/R3TG2IHL7BanvHjAax4CQ==
-length: 1642
+edSignature: hH5KqOHFzM2PBwAzv/F2shiVZgO0Aqpb01eiGQ316pVlwrPNZ2dgcFsekjbPQIrUVkPyWzBnwqk3ANulCDYFDA==
+length: 1422
 -->
