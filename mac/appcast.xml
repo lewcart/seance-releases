@@ -4,17 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.104</title>
-            <pubDate>Sat, 26 Dec 2026 10:57:15 +1000</pubDate>
-            <sparkle:version>0.3.104</sparkle:version>
-            <sparkle:shortVersionString>0.3.104</sparkle:shortVersionString>
+            <title>0.3.105</title>
+            <pubDate>Sat, 26 Dec 2026 15:06:26 +1000</pubDate>
+            <sparkle:version>0.3.105</sparkle:version>
+            <sparkle:shortVersionString>0.3.105</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Room for a week of videos sent from your phone, now that big ones attach (this needs iOS build 159 or later).
+            <description sparkle:format="markdown"><![CDATA[When a chat says the Mac is overloaded or full, and it really is, a card shows under that message with what's using it. Put idle chats to sleep, shut down a simulator or quit an app right there. A sleeping chat keeps its tab and wakes where it left off.
+
+Also fixed: opening a chat on the Mac that you'd already woken from your phone could type Séance's own resume command into its message box.
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.104/Seance-0.3.104.dmg" length="106431767" type="application/octet-stream" sparkle:edSignature="wx2LKvVbIFgx0W8audqXLuO9agnFkGGE9vw2ZRqX1QkF/Al8gYQLuZIkn/3s8xlN9r+TD7w7RA5HckXsZYXUAg=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.105/Seance-0.3.105.dmg" length="106716306" type="application/octet-stream" sparkle:edSignature="lxyPgGYEj/YY7aDSLRBbpl90j7Yzg6ja3KohXbMeQ4ejU+OQUvPewEKo0unkkEmjElTgtgjkdZRgSe04/QDZBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jQdBNobZFboKi1H2oZ3xQ4C7tqdSPUMDc3V2mK4WanSYpJJvUYDa4qcC5uqsSyV4SqlFwuX0ohcj12Ct8smlCg==
-length: 1251
+edSignature: o1870gdKiSJzmgng+NwebvM7Hgbyr6gcS57ii9YqY8juH2rHIypExo/ZFiReMzdGTlVLeyQlzTRAzWbue9NICg==
+length: 1537
 -->
