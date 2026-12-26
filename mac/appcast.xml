@@ -4,19 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.103</title>
-            <pubDate>Fri, 25 Dec 2026 21:46:19 +1000</pubDate>
-            <sparkle:version>0.3.103</sparkle:version>
-            <sparkle:shortVersionString>0.3.103</sparkle:shortVersionString>
+            <title>0.3.104</title>
+            <pubDate>Sat, 26 Dec 2026 10:57:15 +1000</pubDate>
+            <sparkle:version>0.3.104</sparkle:version>
+            <sparkle:shortVersionString>0.3.104</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Alerts are no longer lost when Apple refuses them. All of Séance's alerts now sign in to Apple the same way, and one that can't get through is tried again while it still matters.
-- When every Claude account is at its limit, a stopped chat carries on by itself as soon as one resets. It uses its own account if that has room, and waits if you have a draft in its message box.
-- A long draft is no longer at risk when a chat goes back to its own account.
+            <description sparkle:format="markdown"><![CDATA[Room for a week of videos sent from your phone, now that big ones attach (this needs iOS build 159 or later).
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.103/Seance-0.3.103.dmg" length="105806946" type="application/octet-stream" sparkle:edSignature="8YTHxu7evINGONLHisuv1EyDiJhwyNJr4ROEeapMUk/GiWmQM0quIZnz82wAFS2T37D7oAw28ucL5w8GynUbDw=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.104/Seance-0.3.104.dmg" length="106431767" type="application/octet-stream" sparkle:edSignature="wx2LKvVbIFgx0W8audqXLuO9agnFkGGE9vw2ZRqX1QkF/Al8gYQLuZIkn/3s8xlN9r+TD7w7RA5HckXsZYXUAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: opRtJXxX+M0j/YNKyj0T3Pi3iOtXDWZXoMJyH9xp6x+7yHdi79goyN7cLkXlAKx5fpHCPrruL9AFaEadjJMNBA==
-length: 1597
+edSignature: jQdBNobZFboKi1H2oZ3xQ4C7tqdSPUMDc3V2mK4WanSYpJJvUYDa4qcC5uqsSyV4SqlFwuX0ohcj12Ct8smlCg==
+length: 1251
 -->
