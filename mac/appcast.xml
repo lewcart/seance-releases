@@ -4,17 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.106</title>
-            <pubDate>Thu, 31 Dec 2026 14:00:47 +1000</pubDate>
-            <sparkle:version>0.3.106</sparkle:version>
-            <sparkle:shortVersionString>0.3.106</sparkle:shortVersionString>
+            <title>0.3.107</title>
+            <pubDate>Fri, 01 Jan 2027 08:55:10 +1000</pubDate>
+            <sparkle:version>0.3.107</sparkle:version>
+            <sparkle:shortVersionString>0.3.107</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Links that open Séance to a chat, one message, a file or a set of questions now work on the Mac too, with a "Back to Duet" button when that's where you came from. Links only open things: they never send or answer for you. An archived chat asks before it's restored.
+            <description sparkle:format="markdown"><![CDATA[A message to Claude now counts as sent only once it has left Claude's message box. Before, one could sit there unsent while Séance said it had gone.
+
+Séance waits until the message shows in the box before pressing Return, then checks that it left. If it didn't, Séance says it's typed but not sent.
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.106/Seance-0.3.106.dmg" length="106849267" type="application/octet-stream" sparkle:edSignature="6d4XTg5oyGF2LOdFq08wSn54ZcEgX1clJyp/XKz1642jypij819ayKVcdNw0pjn3legFY1FozFUFG7n0ctwFDQ=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.107/Seance-0.3.107.dmg" length="106931979" type="application/octet-stream" sparkle:edSignature="b4ROlDzwVr1zt2kt7W+eDOixMQpb2AKB+tC+LhMo20Wpiz0li/0zG6PjvYygQz4wusi1kfVISVg2JSCZfNIIBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lNzQDQ+HxyoWhiCktqeu+neV+UkggsQe3beudqOiqjR1xuLyHn2ms567Em8iEA3A+3x0l39C+JQZrFpKrIqIAw==
-length: 1408
+edSignature: mb4U1WhbrpKlQOulFx4KgMw89DemOp2zxPdk1NmtQOOWGQbqlJdy9obs6rzsACGq2/9XC3PCQWpeC7VSmYBXAg==
+length: 1443
 -->
