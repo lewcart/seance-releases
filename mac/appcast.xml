@@ -4,19 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.105</title>
-            <pubDate>Sat, 26 Dec 2026 15:06:26 +1000</pubDate>
-            <sparkle:version>0.3.105</sparkle:version>
-            <sparkle:shortVersionString>0.3.105</sparkle:shortVersionString>
+            <title>0.3.106</title>
+            <pubDate>Thu, 31 Dec 2026 14:00:47 +1000</pubDate>
+            <sparkle:version>0.3.106</sparkle:version>
+            <sparkle:shortVersionString>0.3.106</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[When a chat says the Mac is overloaded or full, and it really is, a card shows under that message with what's using it. Put idle chats to sleep, shut down a simulator or quit an app right there. A sleeping chat keeps its tab and wakes where it left off.
-
-Also fixed: opening a chat on the Mac that you'd already woken from your phone could type Séance's own resume command into its message box.
+            <description sparkle:format="markdown"><![CDATA[Links that open Séance to a chat, one message, a file or a set of questions now work on the Mac too, with a "Back to Duet" button when that's where you came from. Links only open things: they never send or answer for you. An archived chat asks before it's restored.
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.105/Seance-0.3.105.dmg" length="106716306" type="application/octet-stream" sparkle:edSignature="lxyPgGYEj/YY7aDSLRBbpl90j7Yzg6ja3KohXbMeQ4ejU+OQUvPewEKo0unkkEmjElTgtgjkdZRgSe04/QDZBA=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.106/Seance-0.3.106.dmg" length="106849267" type="application/octet-stream" sparkle:edSignature="6d4XTg5oyGF2LOdFq08wSn54ZcEgX1clJyp/XKz1642jypij819ayKVcdNw0pjn3legFY1FozFUFG7n0ctwFDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: o1870gdKiSJzmgng+NwebvM7Hgbyr6gcS57ii9YqY8juH2rHIypExo/ZFiReMzdGTlVLeyQlzTRAzWbue9NICg==
-length: 1537
+edSignature: lNzQDQ+HxyoWhiCktqeu+neV+UkggsQe3beudqOiqjR1xuLyHn2ms567Em8iEA3A+3x0l39C+JQZrFpKrIqIAw==
+length: 1408
 -->
