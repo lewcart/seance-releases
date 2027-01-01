@@ -4,19 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.107</title>
-            <pubDate>Fri, 01 Jan 2027 08:55:10 +1000</pubDate>
-            <sparkle:version>0.3.107</sparkle:version>
-            <sparkle:shortVersionString>0.3.107</sparkle:shortVersionString>
+            <title>0.3.108</title>
+            <pubDate>Fri, 01 Jan 2027 13:00:35 +1000</pubDate>
+            <sparkle:version>0.3.108</sparkle:version>
+            <sparkle:shortVersionString>0.3.108</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[A message to Claude now counts as sent only once it has left Claude's message box. Before, one could sit there unsent while Séance said it had gone.
+            <description sparkle:format="markdown"><![CDATA[**An alert for every permission request.** Some of Claude's requests to run a command count down and are refused after two minutes, and Séance stayed silent for them. Now your phone is told as soon as one appears: which chat, what it wants to do, and how long is left.
 
-Séance waits until the message shows in the box before pressing Return, then checks that it left. If it didn't, Séance says it's typed but not sent.
+**Blocked, when nobody answered.** A chat whose request ran out is marked Blocked, so you can see what it couldn't do.
+
+**Fewer false alarms.** A finished chat no longer says it needs you because its title or last reply mentions permission.
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.107/Seance-0.3.107.dmg" length="106931979" type="application/octet-stream" sparkle:edSignature="b4ROlDzwVr1zt2kt7W+eDOixMQpb2AKB+tC+LhMo20Wpiz0li/0zG6PjvYygQz4wusi1kfVISVg2JSCZfNIIBw=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.108/Seance-0.3.108.dmg" length="107098413" type="application/octet-stream" sparkle:edSignature="f8TZw4ZtJf6VSkHwl48o3Br+h/V12inCnMltYaiNWxNxhwrj1I0zNHAt7c9OWydrZx8Hgu3jc3toyd+kPmHsDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mb4U1WhbrpKlQOulFx4KgMw89DemOp2zxPdk1NmtQOOWGQbqlJdy9obs6rzsACGq2/9XC3PCQWpeC7VSmYBXAg==
-length: 1443
+edSignature: 93dZjWZPo3DgpL/GzwDniDHnDdoQscP2MdWP0q1HmVFlgQ8/asjaXoZD/3CArXtfFAaiSrNd+8pDiVDdeKzYDQ==
+length: 1653
 -->
