@@ -4,21 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Seance</title>
         <item>
-            <title>0.3.108</title>
-            <pubDate>Fri, 01 Jan 2027 13:00:35 +1000</pubDate>
-            <sparkle:version>0.3.108</sparkle:version>
-            <sparkle:shortVersionString>0.3.108</sparkle:shortVersionString>
+            <title>0.3.109</title>
+            <pubDate>Sat, 02 Jan 2027 13:54:26 +1000</pubDate>
+            <sparkle:version>0.3.109</sparkle:version>
+            <sparkle:shortVersionString>0.3.109</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[**An alert for every permission request.** Some of Claude's requests to run a command count down and are refused after two minutes, and Séance stayed silent for them. Now your phone is told as soon as one appears: which chat, what it wants to do, and how long is left.
+            <description sparkle:format="markdown"><![CDATA[**Answer your Mac's permission prompts from your phone.** When an app asks to use your files, microphone and so on, the prompt can now go to your phone, and the button you choose is pressed on the Mac.
 
-**Blocked, when nobody answered.** A chat whose request ran out is marked Blocked, so you can see what it couldn't do.
+To set it up, turn it on in Settings → Devices → This Mac, allow Séance Prompts under Accessibility when the Mac asks, then choose Confirm Devices… and confirm your phone with Touch ID or your password. Only phones and iPads you confirm can answer.
 
-**Fewer false alarms.** A finished chat no longer says it needs you because its title or last reply mentions permission.
+Password prompts always stay on the Mac, and nothing is sent while it's locked.
 ]]></description>
-            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.108/Seance-0.3.108.dmg" length="107098413" type="application/octet-stream" sparkle:edSignature="f8TZw4ZtJf6VSkHwl48o3Br+h/V12inCnMltYaiNWxNxhwrj1I0zNHAt7c9OWydrZx8Hgu3jc3toyd+kPmHsDQ=="></enclosure>
+            <enclosure url="https://github.com/lewcart/seance-releases/releases/download/mac-v0.3.109/Seance-0.3.109.dmg" length="117265873" type="application/octet-stream" sparkle:edSignature="xI1kst6fsr8NLfHwRPSY3fdNF6/kRAshkaXtf0iGVtI1m0Rqyq4Fo5llgqRd7fobAynNIGVBpGREbY652Y07Cw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 93dZjWZPo3DgpL/GzwDniDHnDdoQscP2MdWP0q1HmVFlgQ8/asjaXoZD/3CArXtfFAaiSrNd+8pDiVDdeKzYDQ==
-length: 1653
+edSignature: zMNqnW12yZ53MZpaRpyg2N3lYw3v+DGi6zWh8DBVZQTNp+5oCJNat4SxIMzqfrOi6ajSOsRJUqdVovr3OhywAg==
+length: 1681
 -->
